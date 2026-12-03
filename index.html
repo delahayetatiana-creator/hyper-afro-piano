@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hyper Afro-Piano | Tatiana Ventura</title>
+<meta name="description" content="Hyper Afro-Piano: a musical style created by Tatiana Ventura with AI music tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0d0c;--card:#1b1816;--line:#2e2925;--ink:#f4efe9;--mut:#b5aba1;--acc:#ff8a3d;--acc2:#ffd24a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 28px;background:radial-gradient(120% 90% at 0% 0%,#3a1d0c 0%,transparent 60%),radial-gradient(90% 80% at 100% 0%,#3a2a08 0%,transparent 55%)}
+.kick{font:700 12px/1 "Space Grotesk",sans-serif;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+h1{font:700 clamp(40px,8vw,72px)/1 "Space Grotesk",sans-serif;margin:12px 0 10px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:18px;max-width:60ch;margin:0}
+h2{font:700 22px/1.2 "Space Grotesk",sans-serif;margin:40px 0 14px}
+.def{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:640px){.def{grid-template-columns:minmax(0,1fr)}}
+.def div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.def b{display:block;font:700 16px "Space Grotesk",sans-serif;margin-bottom:4px;color:var(--acc2)}
+.def p{margin:0;color:var(--mut);font-size:14.5px}
+.track{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.num{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a0f05;font:700 16px "Space Grotesk",sans-serif}
+.tinfo{flex:1;min-width:0}
+.tname{font:700 17px "Space Grotesk",sans-serif}
+.tmeta{color:var(--mut);font-size:13px}
+audio{width:100%;margin-top:8px;height:36px}
+.react{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px;align-items:center}
+@media(max-width:640px){.react{grid-template-columns:minmax(0,1fr)}}
+video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000}
+.react p{color:var(--mut);margin:0 0 10px}
+.note{font-size:13px;color:var(--mut)}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kick">Tatiana Ventura · Music project</div>
+  <h1>Hyper <span>Afro-Piano</span></h1>
+  <p class="sub">A new musical style: Afro rhythms and piano-led grooves, created with AI music tools instead of a classic Afro production setup.</p>
+</div></header>
+
+<main class="wrap">
+  <h2>The idea</h2>
+  <div class="def">
+    <div><b>Afro roots</b><p>The groove, percussion and energy of Afro music stay at the centre of every track.</p></div>
+    <div><b>Piano-led</b><p>The piano carries the melody and the identity of the sound.</p></div>
+    <div><b>Built with AI</b><p>Instead of a classic studio production, the tracks are made with AI music tools. I set the concept and direction, select and refine the versions, then remaster the final track.</p></div>
+  </div>
+
+  <h2>Listen</h2>
+  <div class="track"><div class="num">1</div><div class="tinfo"><div class="tname">Wobbly Walk</div><div class="tmeta">Hyper Afro-Piano · remastered · 2:42</div><audio controls preload="none" src="wobbly-walk.mp3"></audio></div></div>
+  <div class="track"><div class="num">2</div><div class="tinfo"><div class="tname">Me</div><div class="tmeta">Hyper Afro-Piano · 2:39</div><audio controls preload="none" src="me.mp3"></audio></div></div>
+  <div class="track"><div class="num">3</div><div class="tinfo"><div class="tname">Danciiii</div><div class="tmeta">Hyper Afro-Piano · 3:30</div><audio controls preload="none" src="danciiii.mp3"></audio></div></div>
+
+  <h2>Audience reaction</h2>
+  <div class="react">
+    <video controls playsinline preload="none" poster="poster.jpg" src="reaction.mp4"></video>
+    <div>
+      <p><b style="color:var(--ink)">Wobbly Walk, played live on TikTok.</b> A music reviewer with around 54,000 followers played the track during a live "Music request" session and reacted to it on camera.</p>
+      <p class="note">Excerpts. The reviewer's face, username and the live comments are blurred to protect the privacy of the reviewer and viewers.</p>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">© 2026 Tatiana Ventura. All tracks are original works, shared here for portfolio review.</div></footer>
+</body>
+</html>
