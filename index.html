@@ -29,7 +29,7 @@ h2{font:700 22px/1.2 "Space Grotesk",sans-serif;margin:40px 0 14px}
 .tname{font:700 17px "Space Grotesk",sans-serif}
 .tmeta{color:var(--mut);font-size:13px}
 audio{width:100%;margin-top:8px;height:36px}
-.react{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px;align-items:center}
+.react{display:grid;grid-template-columns:320px minmax(0,1fr);gap:22px;align-items:center}
 @media(max-width:640px){.react{grid-template-columns:minmax(0,1fr)}}
 video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000}
 .react p{color:var(--mut);margin:0 0 10px}
@@ -59,17 +59,13 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
   <div class="track"><div class="num">4</div><div class="tinfo"><div class="tname">Wobbly Walk (8D version)</div><div class="tmeta">Spatial mix · 2:42 · use headphones</div><audio controls preload="none" src="wobbly-walk-8d.mp3"></audio></div></div>
 
   <h2>Audience reaction</h2>
-  <div class="react">
-    <video controls playsinline preload="none" poster="poster.jpg" src="reaction.mp4"></video>
-    <div>
-      <p><b style="color:var(--ink)">Wobbly Walk, played live on TikTok.</b> A music reviewer with around 54,000 followers played the track during a TikTok live session and reacted to it on camera: smiling, laughing and dancing to it.</p>
-      <p class="note">Excerpts. The reviewer's face is softly blurred, and his username and the live comments are hidden, to protect the privacy of the reviewer and viewers.</p>
-    </div>
+  <div class="def" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Wobbly Walk, played live on TikTok</b><p>A music reviewer with around 54,000 followers played the track during a TikTok live session and reacted to it on camera: smiling, laughing and dancing to it.</p></div>
   </div>
 
   <h2>Next step: 8D sound for video games</h2>
   <div class="react">
-    <video controls playsinline preload="none" poster="door-poster.jpg" src="door-8d.mp4"></video>
+    <div class="track" style="margin:0"><div class="num">8D</div><div class="tinfo"><div class="tname">Everyday scene, before / after</div><div class="tmeta">Normal sound, then 8D spatial mix · use headphones</div><audio controls preload="none" src="door-8d.mp3"></audio></div></div>
     <div>
       <p><b style="color:var(--ink)">The same everyday scene, before and after.</b> A knock, a door opening and closing, a voice, keys on a table. First with normal sound, then with an 8D spatial mix: the sound moves around the listener and becomes muffled when it passes behind.</p>
       <p>In a game, this could tell the player where a sound comes from: a door behind them, keys to their left. I want to explore how spatial sound and music can build a game's environment and culture.</p>
