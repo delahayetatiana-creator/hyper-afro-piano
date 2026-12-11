@@ -77,6 +77,18 @@ video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.orbit *{animation:none!important}}
 .pull{font:700 clamp(26px,4.4vw,42px)/1.15 "Space Grotesk",sans-serif;margin:6px 0 18px;max-width:22ch;background:linear-gradient(90deg,var(--ink),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hl{font:600 clamp(18px,2.4vw,22px)/1.4 "Space Grotesk",sans-serif;color:var(--ink);border-left:4px solid var(--acc);padding:6px 0 6px 18px;margin:8px 0 0;max-width:60ch}
+.ref .num{background:#3a332d;color:var(--ink)}
+.arrow{font:700 13px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:18px 0 10px}
+.arrow:before{content:"\2193  "}
+.dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:10px}
+@media(max-width:720px){.dual{grid-template-columns:minmax(0,1fr)}}
+.dual>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.dual p{margin:10px 0 0;color:#d9d0c6;font-size:15.5px}
+.tag{font:700 12px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2)}
+.outro{margin:56px 0 10px;padding:44px 0 10px;border-top:1px solid var(--line);text-align:center}
+.outro .words{font:700 clamp(24px,4.4vw,44px)/1.25 "Space Grotesk",sans-serif;margin:0 0 18px}
+.outro .words span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.outro .close{color:var(--ink);font-size:clamp(17px,2.2vw,20px);max-width:46ch;margin:0 auto}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--mut);font-size:13px}
 </style>
 </head>
@@ -106,8 +118,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
 <main class="wrap">
   <h2 class="rv">Where it started</h2>
   <p class="pull rv">What will music sound like when we are no longer here?</p>
-  <p class="text rv">What will people listen to? Which genres will exist, and which ones will disappear? This question stayed with me. I was almost jealous of what future listeners will get to hear.</p>
-  <p class="text rv">So I started an experiment. What can AI tools really do for music? Could they help us create, and even predict, where the industry is going?</p>
+  <p class="text rv">What will people listen to? Which new genres will exist? This question stayed with me. I was curious about what future listeners will get to hear.</p>
+  <p class="text rv">It became the starting point of this research. How far can we push AI tools to create music? Could they help us create, and even predict, where the music industry is going?</p>
 
   <h2 class="rv">The method</h2>
   <p class="text rv">I take sound patterns that already exist and rebuild them with AI tools, until they become a sound that did not exist before.</p>
@@ -115,32 +127,44 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
   <p class="hl rv">If this works, artists and production studios can use the same method to open new genres and imagine where music goes next.</p>
 
   <h2 class="rv">Listen</h2>
-  <p class="text">In this research, we no longer have only Afro-piano. Now we can start listening to Hyper Afro-Piano, and testing it on real people.</p>
-  <p class="reg" style="margin:0 0 16px">The Hyper Afro-Piano concept is registered with Musicstart, the protection service of SACEM (the French society of authors and composers).</p>
+  <p class="text rv">Most people have never heard Hyper Afro-Piano. Start with a classic Afrobeat groove, the kind we have been hearing since the 2010s. Then press play on the next tracks and hear the difference.</p>
+  <div class="track rv ref"><div class="num">0</div><div class="tinfo"><div class="tname">Before: classic Afrobeat groove</div><div class="tmeta">Short reference loop made for this page · 0:15</div><audio controls preload="none" src="afrobeat-reference.mp3"></audio></div></div>
+  <p class="arrow rv">Now: Hyper Afro-Piano</p>
   <div class="track rv"><div class="num">1</div><div class="tinfo"><div class="tname">Wobbly Walk</div><div class="tmeta">Remaster by Tatiana Ventura · original base by DJ XOGA · 2:42</div><audio controls preload="none" src="wobbly-walk.mp3"></audio></div></div>
   <div class="track rv"><div class="num">2</div><div class="tinfo"><div class="tname">Wobbly Walk (8D version) · <strong class="hp">use headphones</strong></div><div class="tmeta">8D remaster by Tatiana Ventura · original base by DJ XOGA · 2:42</div><audio controls preload="none" src="wobbly-walk-8d.mp3"></audio></div></div>
   <div class="track rv"><div class="num">3</div><div class="tinfo"><div class="tname">Me</div><div class="tmeta">Remaster by Tatiana Ventura · original base by DJ XOGA · 2:39</div><audio controls preload="none" src="me.mp3"></audio></div></div>
+  <p class="reg" style="margin:14px 0 0">The Hyper Afro-Piano concept is registered with Musicstart, the protection service of SACEM (the French society of authors and composers).</p>
 
   <h2 class="rv">First test with a real audience</h2>
   <div class="react rv">
     <video controls playsinline preload="metadata" poster="reaction-poster.jpg" src="reaction-wobbly.mp4"></video>
     <div>
-      <p>A music reviewer with around 54,000 followers played Wobbly Walk live on TikTok. The point was to see how people react to a genre they have never heard before.</p>
-      <p>He listened, danced to it, and when the track ended he played it again from the start. For a first test, that tells us something: a genre developed with AI tools can catch a real listener.</p>
+      <p class="pull" style="font-size:clamp(26px,3.6vw,38px);margin-top:0">A new genre can catch a real listener.</p>
+      <p>A music reviewer with around 54,000 followers played Wobbly Walk live on TikTok. The goal was to see how people react to a genre they have never heard before.</p>
+      <p>He listened, danced to it, and when the track ended he played it again from the start.</p>
       <p class="note">The video is blurred to protect his privacy and the live comments. The sound is original.</p>
     </div>
   </div>
 
   <h2 class="rv">Why it matters for the Media Lab</h2>
-  <p class="text">We have rock, jazz, hip-hop, techno. Each one changed the industry when it appeared. What if new technology could help us create the next ones, on purpose?</p>
-  <p class="text">Hyper Afro-Piano started with Afro music. The same method could be tried with rock, metal or classical music. What would those new genres sound like? Could artists build careers on them? Could studios release and sell them? This is a chance to shape what the music industry looks like in the years ahead.</p>
-  <p class="text">There is also a cultural side. A defined, registered style gives artists a frame to make something new that is still rooted in a culture, which is very different from the generic tracks AI produces today.</p>
-  <p class="text">And it opens questions about people. How does working with AI change an artist's creative identity and confidence? How do listeners react when they learn a genre was developed with AI?</p>
+  <p class="pull rv">Every genre was born from a new technology.</p>
+  <p class="text rv">Rock, jazz, hip-hop, techno: each one changed the industry when it appeared. Hip-hop was born in the Bronx in the 1970s, when DJs used two turntables to loop the breaks of funk records. Drum machines like the Roland TR-808 and samplers like the Akai MPC then shaped its sound for decades.</p>
+  <p class="hl rv">If turntables and samplers could give birth to hip-hop, why couldn't AI give birth to the next genre, on purpose?</p>
+  <p class="text rv" style="margin-top:18px">Hyper Afro-Piano started with Afro music. The same method could be tried with rock, metal or classical music. What would those new genres sound like? Could artists build careers on them? Could studios release and sell them? What if people could already hear what the future of music sounds like? This is a chance to shape the music industry of the years ahead.</p>
+  <p class="text rv">There is also a cultural side. A defined, registered style gives artists a frame to make something new that is still rooted in a culture, which is very different from the generic tracks AI produces today.</p>
+  <p class="text rv">And it opens questions about people. How does working with AI change an artist's creative identity and confidence? How do listeners react when they learn a genre was developed with AI?</p>
 
   <h2 class="rv">Next step: spatial sound</h2>
-  <p class="text">The 8D version of Wobbly Walk is a first step toward spatial sound, where the sound moves around the listener.</p>
-  <p class="text"><b>Gaming.</b> Games keep getting more realistic. Look at the attention around GTA 6. People talk a lot about how real fights and graphics look, much less about sound. I believe the next step in realism could come from spatial sound: hearing a door open behind you, a voice on your left, someone shooting from far away, and knowing exactly where it comes from. Music can also build the culture and atmosphere of a game world.</p>
-  <p class="text"><b>Concerts and spaces.</b> Could a concert or a stage show be built entirely in 8D sound? Could you walk through an environment, or visit a museum, and hear sounds travel from left to right and surround you as you move?</p>
+  <p class="text rv">The 8D version of Wobbly Walk is a first step toward spatial sound, where the sound moves around the listener.</p>
+  <div class="dual">
+    <div class="rv"><span class="tag">Gaming</span><p>Video games are becoming more realistic every year, and the attention around GTA 6 shows how much players expect. Most of that effort goes into graphics and physics. Sound is the next frontier: hearing a door open behind you, a voice on your left, a shot fired far away, and knowing exactly where it comes from. Music can also build the culture and atmosphere of a game world, a museum or any environment.</p></div>
+    <div class="rv"><span class="tag">Concerts and spaces</span><p>Could a concert or a stage show be built entirely on spatial or 8D sound, the way holographic artists are now brought on stage? Could you walk through an environment, or visit a museum, and hear sounds travel from left to right and surround you as you move?</p></div>
+  </div>
+
+  <section class="outro rv">
+    <p class="words"><span>Creativity.</span> <span>Technology.</span> <span>Engineering.</span> <span>Collaboration.</span></p>
+    <p class="close">The future of music will not be written by one person. It will be built together, by artists, engineers and researchers.</p>
+  </section>
 </main>
 
 <footer><div class="wrap">© 2026 Tatiana Ventura. Hyper Afro-Piano style and remasters by Tatiana Ventura; original bases by DJ XOGA. Shared here for portfolio review.</div></footer>
