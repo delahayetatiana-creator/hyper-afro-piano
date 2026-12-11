@@ -89,6 +89,14 @@ video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000
 .outro .words{font:700 clamp(24px,4.4vw,44px)/1.25 "Space Grotesk",sans-serif;margin:0 0 18px}
 .outro .words span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .outro .close{color:var(--ink);font-size:clamp(17px,2.2vw,20px);max-width:46ch;margin:0 auto}
+.ph{margin:0 0 14px}
+.ph img,.ph2 img{width:100%;display:block;border-radius:12px;object-fit:cover}
+.ph img{aspect-ratio:16/9}
+.ph figcaption{font-size:11.5px;color:var(--mut);margin-top:6px}
+.ph2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.ph2 img{aspect-ratio:4/5}
+.pro{color:var(--ink);font-weight:600;border-left:3px solid var(--acc2);padding-left:12px}
+.pro a{color:var(--acc2)}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--mut);font-size:13px}
 </style>
 </head>
@@ -141,6 +149,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
     <div>
       <p class="pull" style="font-size:clamp(26px,3.6vw,38px);margin-top:0">A new genre can catch a real listener.</p>
       <p>A music reviewer with around 54,000 followers played Wobbly Walk live on TikTok. He danced to it, and when the track ended, he played it again.</p>
+      <p class="pro">Also reviewed and approved by <a href="https://www.instagram.com/gumbomusic_/" target="_blank" rel="noopener">Gumbo</a>, Grammy Award-winning producer.</p>
       <p class="note">The video is blurred to protect his privacy and the live comments. The sound is original.</p>
     </div>
   </div>
@@ -164,8 +173,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
   <h2 class="rv">Next step: spatial sound</h2>
   <p class="text rv">The 8D version of Wobbly Walk is a first step: sound that moves around the listener.</p>
   <div class="dual">
-    <div class="rv"><span class="tag">Gaming</span><p>Games like GTA 6 push graphics further every year. Sound is the next frontier: a door opening behind you, a voice on your left, a shot far away, and you know exactly where it comes from.</p></div>
-    <div class="rv"><span class="tag">Concerts and spaces</span><p>Holographic artists are already on stage. Next: concerts and museums built on spatial sound, where music travels around you as you move.</p></div>
+    <div class="rv"><figure class="ph"><img src="img-gaming.jpg" alt="Gameplay scene with gunfire in a street"><figcaption>Illustration: open-world gameplay footage</figcaption></figure><span class="tag">Gaming</span><p>Games like GTA 6 push graphics further every year. Sound is the next frontier: a door opening behind you, a voice on your left, a shot far away, and you know exactly where it comes from.</p></div>
+    <div class="rv"><div class="ph2"><img src="img-concert.jpg" alt="Orchestra on stage"><img src="img-museum.jpg" alt="Immersive museum space"></div><span class="tag">Concerts and spaces</span><p>Holographic artists are already on stage. Next: concerts and museums built on spatial sound, where music travels around you as you move.</p></div>
   </div>
 
   <section class="outro rv">
