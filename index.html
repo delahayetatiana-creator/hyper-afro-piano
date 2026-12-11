@@ -75,6 +75,8 @@ video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.orbit *{animation:none!important}}
+.pull{font:700 clamp(26px,4.4vw,42px)/1.15 "Space Grotesk",sans-serif;margin:6px 0 18px;max-width:22ch;background:linear-gradient(90deg,var(--ink),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hl{font:600 clamp(18px,2.4vw,22px)/1.4 "Space Grotesk",sans-serif;color:var(--ink);border-left:4px solid var(--acc);padding:6px 0 6px 18px;margin:8px 0 0;max-width:60ch}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--mut);font-size:13px}
 </style>
 </head>
@@ -102,16 +104,19 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
 </div></section>
 
 <main class="wrap">
-  <h2 class="rv">What the project is about</h2>
-  <p class="text">Hyper Afro-Piano is an experiment in using AI to develop a new genre of music. I am not asking AI to write songs from nothing. I take existing sound patterns and rebuild them, layer by layer, until they turn into a sound that did not exist before.</p>
-  <p class="text">If this works, artists and production studios could use the same method to open new genres, and to imagine where music is going next.</p>
+  <h2 class="rv">Where it started</h2>
+  <p class="pull rv">What will music sound like when we are no longer here?</p>
+  <p class="text rv">What will people listen to? Which genres will exist, and which ones will disappear? This question stayed with me. I was almost jealous of what future listeners will get to hear.</p>
+  <p class="text rv">So I started an experiment. What can AI tools really do for music? Could they help us create, and even predict, where the industry is going?</p>
 
-  <h2 class="rv">Why Afro music first</h2>
-  <p class="text">The first experiment was done with Afro music. The groove, the percussion and the energy of Afro music stay at the centre of every track. Everything else around them is transformed.</p>
-  <p class="reg">The Hyper Afro-Piano concept is registered with Musicstart, the protection service of SACEM (the French society of authors and composers).</p>
+  <h2 class="rv">The method</h2>
+  <p class="text rv">I take sound patterns that already exist and rebuild them with AI tools, until they become a sound that did not exist before.</p>
+  <p class="text rv">The goal is to create new genres on purpose, not by accident and not as a passing trend.</p>
+  <p class="hl rv">If this works, artists and production studios can use the same method to open new genres and imagine where music goes next.</p>
 
   <h2 class="rv">Listen</h2>
   <p class="text">In this research, we no longer have only Afro-piano. Now we can start listening to Hyper Afro-Piano, and testing it on real people.</p>
+  <p class="reg" style="margin:0 0 16px">The Hyper Afro-Piano concept is registered with Musicstart, the protection service of SACEM (the French society of authors and composers).</p>
   <div class="track rv"><div class="num">1</div><div class="tinfo"><div class="tname">Wobbly Walk</div><div class="tmeta">Remaster by Tatiana Ventura · original base by DJ XOGA · 2:42</div><audio controls preload="none" src="wobbly-walk.mp3"></audio></div></div>
   <div class="track rv"><div class="num">2</div><div class="tinfo"><div class="tname">Wobbly Walk (8D version) · <strong class="hp">use headphones</strong></div><div class="tmeta">8D remaster by Tatiana Ventura · original base by DJ XOGA · 2:42</div><audio controls preload="none" src="wobbly-walk-8d.mp3"></audio></div></div>
   <div class="track rv"><div class="num">3</div><div class="tinfo"><div class="tname">Me</div><div class="tmeta">Remaster by Tatiana Ventura · original base by DJ XOGA · 2:39</div><audio controls preload="none" src="me.mp3"></audio></div></div>
