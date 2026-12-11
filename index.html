@@ -34,6 +34,10 @@ audio{width:100%;margin-top:8px;height:36px}
 video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000}
 .react p{color:var(--mut);margin:0 0 10px}
 .note{font-size:13px;color:var(--mut)}
+.reg{margin:14px 0 0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:12px 16px;color:var(--mut);font-size:14.5px}
+.reg b{color:var(--ink)}
+.hp{color:var(--acc2);text-transform:uppercase;letter-spacing:.04em;font-size:14px}
+.text{color:var(--mut);margin:0;max-width:70ch}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--mut);font-size:13px}
 </style>
 </head>
@@ -41,37 +45,42 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
 <header><div class="wrap">
   <div class="kick">Tatiana Ventura · Music project</div>
   <h1>Hyper <span>Afro-Piano</span></h1>
-  <p class="sub">A new musical style that combines base sound patterns with AI remastering: Afro rhythms and piano-led grooves, pushed into a new sound.</p>
+  <p class="sub">A new musical style I created: Afro rhythms and piano-led grooves, built from sound patterns I select and remaster with AI. A study in how humans and AI can create something original together.</p>
 </div></header>
 
 <main class="wrap">
   <h2>The idea</h2>
   <div class="def">
     <div><b>Afro roots</b><p>The groove, percussion and energy of Afro music stay at the centre of every track.</p></div>
-    <div><b>Piano-led</b><p>The piano carries the melody and the identity of the sound.</p></div>
-    <div><b>Remastered with AI</b><p>I start from base sound patterns that I find and select, then remaster them with AI tools. Combining the two is what creates the Hyper Afro-Piano sound.</p></div>
+    <div><b>Piano-led</b><p>The piano carries the melody and gives the sound its identity.</p></div>
+    <div><b>Human selection + AI</b><p>I find and select base sound patterns, then remaster and transform them with AI tools. The style comes from my choices; AI is the instrument.</p></div>
   </div>
+  <p class="reg"><b>Registered work.</b> The Hyper Afro-Piano concept is registered with Musicstart, the protection service of SACEM (France's authors' and composers' society).</p>
 
   <h2>Listen</h2>
-  <div class="track"><div class="num">1</div><div class="tinfo"><div class="tname">Wobbly Walk</div><div class="tmeta">Hyper Afro-Piano · remastered · 2:42</div><audio controls preload="none" src="wobbly-walk.mp3"></audio></div></div>
-  <div class="track"><div class="num">2</div><div class="tinfo"><div class="tname">Me</div><div class="tmeta">Hyper Afro-Piano · 2:39</div><audio controls preload="none" src="me.mp3"></audio></div></div>
-  <div class="track"><div class="num">3</div><div class="tinfo"><div class="tname">Danciiii</div><div class="tmeta">Hyper Afro-Piano · 3:30</div><audio controls preload="none" src="danciiii.mp3"></audio></div></div>
-  <div class="track"><div class="num">4</div><div class="tinfo"><div class="tname">Wobbly Walk (8D version)</div><div class="tmeta">Spatial mix · 2:42 · use headphones</div><audio controls preload="none" src="wobbly-walk-8d.mp3"></audio></div></div>
+  <div class="track"><div class="num">1</div><div class="tinfo"><div class="tname">Wobbly Walk</div><div class="tmeta">Hyper Afro-Piano · original version · 2:42</div><audio controls preload="none" src="wobbly-walk.mp3"></audio></div></div>
+  <div class="track"><div class="num">2</div><div class="tinfo"><div class="tname">Wobbly Walk (8D version) · <strong class="hp">use headphones</strong></div><div class="tmeta">Spatial mix: the sound moves around the listener · 2:42</div><audio controls preload="none" src="wobbly-walk-8d.mp3"></audio></div></div>
+  <div class="track"><div class="num">3</div><div class="tinfo"><div class="tname">Me</div><div class="tmeta">Hyper Afro-Piano · 2:39</div><audio controls preload="none" src="me.mp3"></audio></div></div>
 
-  <h2>Audience reaction</h2>
-  <div class="def" style="grid-template-columns:minmax(0,1fr)">
-    <div><b>Wobbly Walk, played live on TikTok</b><p>A music reviewer with around 54,000 followers played the track during a TikTok live session and reacted to it on camera: smiling, laughing and dancing to it.</p></div>
-  </div>
-
-  <h2>Next step: 8D sound for video games</h2>
+  <h2>Audience reaction: Wobbly Walk</h2>
   <div class="react">
-    <div class="track" style="margin:0"><div class="num">8D</div><div class="tinfo"><div class="tname">Everyday scene, before / after</div><div class="tmeta">Normal sound, then 8D spatial mix · use headphones</div><audio controls preload="none" src="door-8d.mp3"></audio></div></div>
+    <video controls playsinline preload="metadata" poster="reaction-poster.jpg" src="reaction-wobbly.mp4"></video>
     <div>
-      <p><b style="color:var(--ink)">The same everyday scene, before and after.</b> A knock, a door opening and closing, a voice, keys on a table. First with normal sound, then with an 8D spatial mix: the sound moves around the listener and becomes muffled when it passes behind.</p>
-      <p>In a game, this could tell the player where a sound comes from: a door behind them, keys to their left. I want to explore how spatial sound and music can build a game's environment and culture.</p>
-      <p class="note">Use headphones: the 8D effect almost disappears on speakers. How to keep it without headphones is one of the questions to explore.</p>
+      <p><b style="color:var(--ink)">A first, unprompted test with a real audience.</b> A music reviewer with around 54,000 followers played Wobbly Walk live on TikTok.</p>
+      <p>He listened, danced to it, and when the track ended he chose to play it again from the start.</p>
+      <p class="note">The video is blurred to protect his privacy and the live comments; the sound is original.</p>
     </div>
   </div>
+
+  <h2>Why it matters for the Media Lab</h2>
+  <div class="def">
+    <div><b>AI as an instrument</b><p>Hyper Afro-Piano shows a way to work with AI where the human keeps authorship: the artist selects, decides and shapes; AI transforms.</p></div>
+    <div><b>Authentic and original</b><p>A defined, registered style gives artists a framework to create music that is new and still rooted in a culture, instead of generic AI output.</p></div>
+    <div><b>Human-AI psychology</b><p>It raises research questions: how does co-creating with AI change an artist's creative identity and confidence, and how do listeners react to it?</p></div>
+  </div>
+
+  <h2>Next step: spatial sound for games and media</h2>
+  <p class="text">The 8D version of Wobbly Walk is a first step toward spatial sound. I want to explore how sound that moves around the listener can tell a player where things are (a door behind them, a voice to the left) and how music can build the culture and atmosphere of a game.</p>
 </main>
 
 <footer><div class="wrap">© 2026 Tatiana Ventura. All tracks are original works, shared here for portfolio review.</div></footer>
