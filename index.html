@@ -14,9 +14,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-u
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 header{position:relative;overflow:hidden;padding:110px 0 44px;min-height:380px}
 header video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;z-index:0}
-header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,12,.35) 0%,rgba(15,13,12,.7) 55%,var(--bg) 100%);z-index:1}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,13,12,.55) 0%,rgba(15,13,12,.25) 45%,rgba(15,13,12,0) 70%),linear-gradient(180deg,rgba(15,13,12,0) 0%,rgba(15,13,12,.2) 60%,var(--bg) 100%);z-index:1}
 header .wrap{position:relative;z-index:2}
-header .sub{color:#efe6dc;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+header .sub{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.95),0 0 2px rgba(0,0,0,.9)}
+header .kick{text-shadow:0 1px 6px rgba(0,0,0,.9)}
 header h1{text-shadow:0 2px 18px rgba(0,0,0,.5)}
 .kick{font:700 12px/1 "Space Grotesk",sans-serif;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
 h1{font:700 clamp(40px,8vw,72px)/1 "Space Grotesk",sans-serif;margin:12px 0 10px;letter-spacing:-.02em}
@@ -42,50 +43,53 @@ video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000
 .reg{margin:14px 0 0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:12px 16px;color:var(--mut);font-size:14.5px}
 .reg b{color:var(--ink)}
 .hp{color:var(--acc2);text-transform:uppercase;letter-spacing:.04em;font-size:14px}
-.text{color:var(--mut);margin:0;max-width:70ch}
+.text{color:#d9d0c6;margin:0 0 14px;max-width:72ch;font-size:16.5px}
+.text b{color:var(--ink)}
+.react p{color:#d9d0c6}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--mut);font-size:13px}
 </style>
 </head>
 <body>
 <header><video class="bg" autoplay muted loop playsinline poster="banner-poster.jpg" src="banner.mp4"></video><div class="wrap">
-  <div class="kick">Tatiana Ventura · Music project</div>
+  <div class="kick">Tatiana Ventura · Music research project</div>
   <h1>Hyper <span>Afro-Piano</span></h1>
-  <p class="sub">A new musical style I created: Afro rhythms and piano-led grooves, built from sound patterns I select and remaster with AI. A study in how humans and AI can create something original together.</p>
+  <p class="sub">A new musical genre, built by taking sound patterns that already exist and reworking them with AI tools. The question behind it is simple: what will music sound like in the future?</p>
 </div></header>
 
 <main class="wrap">
-  <h2>The idea</h2>
-  <div class="def">
-    <div><b>Afro roots</b><p>The groove, percussion and energy of Afro music stay at the centre of every track.</p></div>
-    <div><b>Piano-led</b><p>The piano carries the melody and gives the sound its identity.</p></div>
-    <div><b>Human selection + AI</b><p>I find and select base sound patterns, then remaster and transform them with AI tools. The style comes from my choices; AI is the instrument.</p></div>
-  </div>
-  <p class="reg"><b>Registered work.</b> The Hyper Afro-Piano concept is registered with Musicstart, the protection service of SACEM (France's authors' and composers' society).</p>
+  <h2>What the project is about</h2>
+  <p class="text">Hyper Afro-Piano is an experiment in using AI to develop a new genre of music. I am not asking AI to write songs from nothing. I take existing sound patterns and rebuild them, layer by layer, until they turn into a sound that did not exist before.</p>
+  <p class="text">If this works, artists and production studios could use the same method to open new genres, and to imagine where music is going next.</p>
+
+  <h2>Why Afro music first</h2>
+  <p class="text">The first experiment was done with Afro music. The groove, the percussion and the energy of Afro music stay at the centre of every track. Everything else around them is transformed.</p>
+  <p class="reg">The Hyper Afro-Piano concept is registered with Musicstart, the protection service of SACEM (the French society of authors and composers).</p>
 
   <h2>Listen</h2>
   <div class="track"><div class="num">1</div><div class="tinfo"><div class="tname">Wobbly Walk</div><div class="tmeta">Remaster by Tatiana Ventura · original base by DJ XOGA · 2:42</div><audio controls preload="none" src="wobbly-walk.mp3"></audio></div></div>
   <div class="track"><div class="num">2</div><div class="tinfo"><div class="tname">Wobbly Walk (8D version) · <strong class="hp">use headphones</strong></div><div class="tmeta">8D remaster by Tatiana Ventura · original base by DJ XOGA · 2:42</div><audio controls preload="none" src="wobbly-walk-8d.mp3"></audio></div></div>
   <div class="track"><div class="num">3</div><div class="tinfo"><div class="tname">Me</div><div class="tmeta">Remaster by Tatiana Ventura · original base by DJ XOGA · 2:39</div><audio controls preload="none" src="me.mp3"></audio></div></div>
 
-  <h2>Audience reaction: Wobbly Walk</h2>
+  <h2>First test with a real audience</h2>
   <div class="react">
     <video controls playsinline preload="metadata" poster="reaction-poster.jpg" src="reaction-wobbly.mp4"></video>
     <div>
-      <p><b style="color:var(--ink)">A first, unprompted test with a real audience.</b> A music reviewer with around 54,000 followers played Wobbly Walk live on TikTok.</p>
-      <p>He listened, danced to it, and when the track ended he chose to play it again from the start.</p>
-      <p class="note">The video is blurred to protect his privacy and the live comments; the sound is original.</p>
+      <p>A music reviewer with around 54,000 followers played Wobbly Walk live on TikTok. The point was to see how people react to a genre they have never heard before.</p>
+      <p>He listened, danced to it, and when the track ended he played it again from the start. For a first test, that tells us something: a genre developed with AI tools can catch a real listener.</p>
+      <p class="note">The video is blurred to protect his privacy and the live comments. The sound is original.</p>
     </div>
   </div>
 
   <h2>Why it matters for the Media Lab</h2>
-  <div class="def">
-    <div><b>AI as an instrument</b><p>Hyper Afro-Piano shows a way to work with AI where the human keeps authorship: the artist selects, decides and shapes; AI transforms.</p></div>
-    <div><b>Authentic and original</b><p>A defined, registered style gives artists a framework to create music that is new and still rooted in a culture, instead of generic AI output.</p></div>
-    <div><b>Human-AI psychology</b><p>It raises research questions: how does co-creating with AI change an artist's creative identity and confidence, and how do listeners react to it?</p></div>
-  </div>
+  <p class="text">We have rock, jazz, hip-hop, techno. Each one changed the industry when it appeared. What if new technology could help us create the next ones, on purpose?</p>
+  <p class="text">Hyper Afro-Piano started with Afro music. The same method could be tried with rock, metal or classical music. What would those new genres sound like? Could artists build careers on them? Could studios release and sell them? This is a chance to shape what the music industry looks like in the years ahead.</p>
+  <p class="text">There is also a cultural side. A defined, registered style gives artists a frame to make something new that is still rooted in a culture, which is very different from the generic tracks AI produces today.</p>
+  <p class="text">And it opens questions about people. How does working with AI change an artist's creative identity and confidence? How do listeners react when they learn a genre was developed with AI?</p>
 
-  <h2>Next step: spatial sound for games and media</h2>
-  <p class="text">The 8D version of Wobbly Walk is a first step toward spatial sound. I want to explore how sound that moves around the listener can tell a player where things are (a door behind them, a voice to the left) and how music can build the culture and atmosphere of a game.</p>
+  <h2>Next step: spatial sound</h2>
+  <p class="text">The 8D version of Wobbly Walk is a first step toward spatial sound, where the sound moves around the listener.</p>
+  <p class="text"><b>Gaming.</b> Games keep getting more realistic. Look at the attention around GTA 6. People talk a lot about how real fights and graphics look, much less about sound. I believe the next step in realism could come from spatial sound: hearing a door open behind you, a voice on your left, someone shooting from far away, and knowing exactly where it comes from. Music can also build the culture and atmosphere of a game world.</p>
+  <p class="text"><b>Concerts and spaces.</b> Could a concert or a stage show be built entirely in 8D sound? Could you walk through an environment, or visit a museum, and hear sounds travel from left to right and surround you as you move?</p>
 </main>
 
 <footer><div class="wrap">© 2026 Tatiana Ventura. Hyper Afro-Piano style and remasters by Tatiana Ventura; original bases by DJ XOGA. Shared here for portfolio review.</div></footer>
