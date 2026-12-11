@@ -12,7 +12,12 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
-header{padding:64px 0 28px;background:radial-gradient(120% 90% at 0% 0%,#3a1d0c 0%,transparent 60%),radial-gradient(90% 80% at 100% 0%,#3a2a08 0%,transparent 55%)}
+header{position:relative;overflow:hidden;padding:110px 0 44px;min-height:380px}
+header video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;z-index:0}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,12,.35) 0%,rgba(15,13,12,.7) 55%,var(--bg) 100%);z-index:1}
+header .wrap{position:relative;z-index:2}
+header .sub{color:#efe6dc;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+header h1{text-shadow:0 2px 18px rgba(0,0,0,.5)}
 .kick{font:700 12px/1 "Space Grotesk",sans-serif;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
 h1{font:700 clamp(40px,8vw,72px)/1 "Space Grotesk",sans-serif;margin:12px 0 10px;letter-spacing:-.02em}
 h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -42,7 +47,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;colo
 </style>
 </head>
 <body>
-<header><div class="wrap">
+<header><video class="bg" autoplay muted loop playsinline poster="banner-poster.jpg" src="banner.mp4"></video><div class="wrap">
   <div class="kick">Tatiana Ventura · Music project</div>
   <h1>Hyper <span>Afro-Piano</span></h1>
   <p class="sub">A new musical style I created: Afro rhythms and piano-led grooves, built from sound patterns I select and remaster with AI. A study in how humans and AI can create something original together.</p>
